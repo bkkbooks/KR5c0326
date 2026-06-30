@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0326/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0326/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大還丹照鑑
+  date: '2015-08-29 00:56:08.892686'
+  source:
+    repository: kanripo
+    path: KR5c0326
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0326_000-ZTDZ.yaml, hash: 'sha256:5c0e5f76b6d4f8f4199a1b3b8a4a22af56fd30264d7b70869074cec391c885aa'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0326_000-ZTDZ.markers.yaml, hash: 'sha256:bcd10600447550e499f298201875b72da86c6bbc0e58606cdedbdcae2d394879'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0326_SJB_000-190304a
+    span:
+    - body
+    - 0
+    - 6020
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:76f563320b07bd9babe774d3315e37dd0c9d60b9be5e64dbe26d88e41d97c87a
